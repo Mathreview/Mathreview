@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Neon Arcade is a vibrant, responsive gaming community homepage built with plain HTML and CSS."
+    />
+    <title>Neon Arcade — Find Your Next Quest</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to the main content</a>
+
+    <header class="site-header" id="top">
+      <a class="brand" href="#top" aria-label="Neon Arcade home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>NEON<span>ARCADE</span></span>
+      </a>
+
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#games">Games</a>
+        <a href="#updates">Updates</a>
+        <a href="#community">Community</a>
+      </nav>
+
+      <a class="button button--small" href="#games">Play now <span aria-hidden="true">↗</span></a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section-shell" aria-labelledby="hero-heading">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> The arcade is online</p>
+          <!-- EDIT: Change the main welcome message below. -->
+          <h1 id="hero-heading">Get lost <span>in the game.</span></h1>
+          <p class="hero-intro">
+            Discover pulse-racing worlds, fresh weekly challenges, and a crew that always saves you a seat.
+          </p>
+          <div class="hero-actions">
+            <a class="button" href="#games">Explore games <span aria-hidden="true">↓</span></a>
+            <a class="text-link" href="#community">Meet the community <span aria-hidden="true">→</span></a>
+          </div>
+          <ul class="hero-stats" aria-label="Neon Arcade highlights">
+            <li><strong>12</strong><span>worlds to play</span></li>
+            <li><strong>24/7</strong><span>players online</span></li>
+            <li><strong>Every Fri.</strong><span>new challenges</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__grid"></div>
+          <div class="hero-art__moon"></div>
+          <div class="hero-art__ring hero-art__ring--one"></div>
+          <div class="hero-art__ring hero-art__ring--two"></div>
+          <div class="hero-art__orb hero-art__orb--one"></div>
+          <div class="hero-art__orb hero-art__orb--two"></div>
+          <div class="hero-art__card">
+            <span>FEATURED QUEST</span>
+            <strong>NEON<br />DRIFT</strong>
+            <small>RACE THE SUNSET</small>
+          </div>
+          <div class="hero-art__ship">✦</div>
+        </div>
+      </section>
+
+      <section class="games-section section-shell" id="games" aria-labelledby="games-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Pick your portal</p>
+            <h2 id="games-heading">Start somewhere <span>unforgettable.</span></h2>
+          </div>
+          <p class="section-intro">Four worlds, four moods. Find the one that feels like your kind of chaos.</p>
+        </div>
+
+        <div class="game-grid">
+          <!-- GAME CARD 1: Change the title, category, description, and player count here. -->
+          <article class="game-card game-card--featured">
+            <a href="#community" aria-label="Explore Neon Drift with the community">
+              <div class="game-art game-art--drift" aria-hidden="true">
+                <span class="game-art__label">01</span>
+                <span class="drift-sun"></span>
+                <span class="drift-track"></span>
+                <span class="drift-car">▰</span>
+              </div>
+              <div class="game-card__body">
+                <div class="game-card__meta"><span>Racing</span><span class="live-badge">Live</span></div>
+                <h3>Neon Drift</h3>
+                <p>Thread impossible turns through a sunset city that never powers down.</p>
+                <div class="game-card__footer"><span><i class="online-dot"></i> 1,284 playing</span><b>Enter <span aria-hidden="true">↗</span></b></div>
+              </div>
+            </a>
+          </article>
+
+          <!-- GAME CARD 2 -->
+          <article class="game-card">
+            <a href="#community" aria-label="Explore Mythic Vale with the community">
+              <div class="game-art game-art--vale" aria-hidden="true">
+                <span class="game-art__label">02</span>
+                <span class="vale-moon"></span>
+                <span class="vale-mountain vale-mountain--back"></span>
+                <span class="vale-mountain vale-mountain--front"></span>
+                <span class="vale-tower">♜</span>
+              </div>
+              <div class="game-card__body">
+                <div class="game-card__meta"><span>Adventure RPG</span><span>Co-op</span></div>
+                <h3>Mythic Vale</h3>
+                <p>Gather your party and wake an ancient kingdom from its enchanted sleep.</p>
+                <div class="game-card__footer"><span><i class="online-dot"></i> 860 exploring</span><b>Enter <span aria-hidden="true">↗</span></b></div>
+              </div>
+            </a>
+          </article>
+
+          <!-- GAME CARD 3 -->
+          <article class="game-card">
+            <a href="#community" aria-label="Explore Orbitfall with the community">
+              <div class="game-art game-art--orbit" aria-hidden="true">
+                <span class="game-art__label">03</span>
+                <span class="orbit-planet"></span>
+                <span class="orbit-ring"></span>
+                <span class="orbit-satellite">✦</span>
+              </div>
+              <div class="game-card__body">
+                <div class="game-card__meta"><span>Strategy</span><span>New season</span></div>
+                <h3>Orbitfall</h3>
+                <p>Build your fleet, outthink rival captains, and make the cosmos yours.</p>
+                <div class="game-card__footer"><span><i class="online-dot"></i> 542 plotting</span><b>Enter <span aria-hidden="true">↗</span></b></div>
+              </div>
+            </a>
+          </article>
+
+          <!-- GAME CARD 4: This card opens the BuildNow game in its own tab. -->
+          <article class="game-card">
+            <a href="buildnow.html" target="_blank" rel="noopener" aria-label="Play BuildNow GG in a new tab">
+              <div class="game-art game-art--brawl" aria-hidden="true">
+                <span class="game-art__label">04</span>
+                <span class="brawl-pixel brawl-pixel--one"></span>
+                <span class="brawl-pixel brawl-pixel--two"></span>
+                <span class="brawl-pixel brawl-pixel--three"></span>
+                <span class="brawl-bolt">ϟ</span>
+              </div>
+              <div class="game-card__body">
+                <div class="game-card__meta"><span>3D shooter</span><span class="live-badge">Play now</span></div>
+                <h3>BuildNow GG</h3>
+                <p>Jump into a fast-moving 3D arena game, right from your browser.</p>
+                <div class="game-card__footer"><span><i class="online-dot"></i> Ready to launch</span><b>Play <span aria-hidden="true">↗</span></b></div>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="play-section section-shell" aria-labelledby="play-heading">
+        <div class="section-heading section-heading--centered">
+          <p class="eyebrow">More than a high score</p>
+          <h2 id="play-heading">Here for the <span>good games.</span></h2>
+        </div>
+        <div class="benefit-grid">
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">⌁</span>
+            <h3>Jump right in</h3>
+            <p>Simple entry points, clear game nights, and always something worth trying.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">✦</span>
+            <h3>Find your people</h3>
+            <p>Squad up with players who love swapping strategies as much as winning.</p>
+          </article>
+          <article class="benefit-card">
+            <span class="benefit-card__icon" aria-hidden="true">↟</span>
+            <h3>Chase the next level</h3>
+            <p>Weekly challenges and seasonal events keep the adventure moving forward.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="updates-section section-shell" id="updates" aria-labelledby="updates-heading">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">From the arcade</p>
+            <h2 id="updates-heading">What’s <span>happening now.</span></h2>
+          </div>
+          <a class="text-link" href="#community">See the community <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="update-grid">
+          <!-- EDIT: Replace these three updates with your own announcements. -->
+          <article class="update-card"><p>EVENT · FRI, 8 PM</p><h3>Sunset Sprint hits Neon Drift.</h3><span>Race for the top 100 →</span></article>
+          <article class="update-card"><p>UPDATE · THIS WEEK</p><h3>Three new guild quests land in Mythic Vale.</h3><span>Build your party →</span></article>
+          <article class="update-card"><p>COMMUNITY · OPEN</p><h3>Share the clip you can’t stop replaying.</h3><span>Show us your best →</span></article>
+        </div>
+      </section>
+
+      <section class="community-section section-shell" id="community" aria-labelledby="community-heading">
+        <div class="community-panel">
+          <div class="community-panel__copy">
+            <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> A place to play together</p>
+            <h2 id="community-heading">One more game?</h2>
+            <p>There’s room in the party. Browse the worlds above and choose the next adventure for your crew.</p>
+            <a class="button" href="#games">Choose a world <span aria-hidden="true">↑</span></a>
+          </div>
+          <div class="community-panel__art" aria-hidden="true">
+            <span class="community-star community-star--one">✦</span>
+            <span class="community-star community-star--two">✧</span>
+            <span class="community-star community-star--three">✦</span>
+            <span class="community-bubble community-bubble--one">GG!</span>
+            <span class="community-bubble community-bubble--two">+1</span>
+            <span class="community-portal"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer section-shell">
+      <a class="brand" href="#top" aria-label="Back to Neon Arcade home">
+        <span class="brand-mark" aria-hidden="true">✦</span>
+        <span>NEON<span>ARCADE</span></span>
+      </a>
+      <p>Built for good games and better company.</p>
+      <nav aria-label="Footer navigation"><a href="#games">Games</a><a href="#updates">Updates</a><a href="#community">Community</a></nav>
+    </footer>
+  </body>
+</html>
