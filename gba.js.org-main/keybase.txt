@@ -1,0 +1,56 @@
+==================================================================
+https://keybase.io/wispaelis
+--------------------------------------------------------------------
+
+I hereby claim:
+
+  * I am an admin of https://gba.js.org
+  * I am wispaelis (https://keybase.io/wispaelis) on keybase.
+  * I have a public key ASD3QGJvuRXbuw_6c7AUiZkxTkI_fuk927dvK4WWW8snXAo
+
+To do so, I am signing this object:
+
+{
+  "body": {
+    "key": {
+      "eldest_kid": "0120f740626fb915dbbb0ffa73b0148999314e423f7ee93ddbb76f2b85965bcb275c0a",
+      "host": "keybase.io",
+      "kid": "0120f740626fb915dbbb0ffa73b0148999314e423f7ee93ddbb76f2b85965bcb275c0a",
+      "uid": "71ed2a3c3015bb0e789c9977030b3c19",
+      "username": "wispaelis"
+    },
+    "merkle_root": {
+      "ctime": 1795479020,
+      "hash": "cd50b49b98892820b4e47bb733810470486098d8be759a309c10a369c031a668e96b01485fab7ddfdca39a7e9b7d0032b6d794480842846501cee15fd10e8997",
+      "hash_meta": "51abf5968d482bf89fa6cdbd33bfc6dea97899f2595bd65fdb95cc941f9ee43d",
+      "seqno": 27898167
+    },
+    "service": {
+      "entropy": "6WXf4YtfsPMF4kFqBI5gD3DE",
+      "hostname": "gba.js.org",
+      "protocol": "https:"
+    },
+    "type": "web_service_binding",
+    "version": 2
+  },
+  "client": {
+    "name": "keybase.io go client",
+    "version": "6.6.3"
+  },
+  "ctime": 1795479122,
+  "expire_in": 504576000,
+  "prev": "ea5ceaf82818835bb042fce6be7ae77304b5fdab61fd7e138639a6c6c54fa772",
+  "seqno": 13,
+  "tag": "signature"
+}
+
+which yields the signature:
+
+hKRib2R5hqhkZXRhY2hlZMOpaGFzaF90eXBlCqNrZXnEIwEg90Bib7kV27sP+nOwFImZMU5CP37pPdu3byuFllvLJ1wKp3BheWxvYWTESpcCDcQg6lzq+CgYg1uwQvzmvnrncwS1/ath/X4ThjmmxsVPp3LEIDn/PVF/SETifPLi3Okx02jBfyKeWMcJm+Ro8zGMyuGpAgHCo3NpZ8RAi2wOAhzj6uEJQbdWpEGyGZVbTjJLDV/hYSh8wSVtroE08Kirqu4RgSVkSVMXR2upJpTvOT2liSLU1NYu4OwwC6hzaWdfdHlwZSCkaGFzaIKkdHlwZQildmFsdWXEIBk9nRzk+u3si45A8rNB610AOS5Kvcm+3Z6fFsErl4Fno3RhZ80CAqd2ZXJzaW9uAQ==
+
+And finally, I am proving ownership of this host by posting or
+appending to this document.
+
+View my publicly-auditable identity here: https://keybase.io/wispaelis
+
+==================================================================
