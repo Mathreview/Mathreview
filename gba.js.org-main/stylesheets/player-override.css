@@ -62,3 +62,40 @@ a:visited {
     color: white;
     text-decoration: underline;
 }
+/* Neon Arcade glass theme */
+html, body {
+  color: #fafaff;
+  background:
+    radial-gradient(50rem 38rem at 91% -9%, rgba(173, 119, 255, .38), transparent 52%),
+    radial-gradient(40rem 34rem at -9% 20%, rgba(88, 213, 255, .28), transparent 56%),
+    radial-gradient(38rem 34rem at 49% 92%, rgba(255, 126, 188, .18), transparent 58%),
+    #080917;
+}
+
+#menu_top {
+  background: rgba(24, 26, 57, .78);
+  border-bottom: 1px solid rgba(255, 255, 255, .22);
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .28);
+  backdrop-filter: blur(24px) saturate(1.35);
+}
+
+#menu_top li {
+  color: #fafaff;
+  background: transparent;
+}
+
+#menu_top li:hover {
+  background: rgba(255, 255, 255, .12);
+}
+
+#menu_top ul {
+  background: rgba(20, 23, 48, .96);
+  border: 1px solid rgba(255, 255, 255, .22);
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(0, 0, 0, .35);
+  backdrop-filter: blur(24px);
+}
+
+#emulator_target {
+  box-shadow: 0 20px 70px rgba(0, 0, 0, .35);
+}
